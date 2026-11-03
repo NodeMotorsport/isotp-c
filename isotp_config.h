@@ -51,7 +51,7 @@
  * A value of 0 asks the sender not to wait for further block acknowledgements.
  */
 #ifndef ISO_TP_DEFAULT_BLOCK_SIZE
-    #define ISO_TP_DEFAULT_BLOCK_SIZE 8
+    #define ISO_TP_DEFAULT_BLOCK_SIZE 0
 #endif
 
 /** Minimum Consecutive Frame separation requested by the receiver, in microseconds.
@@ -71,7 +71,7 @@
  * deadline comparisons remain unambiguous.
  */
 #ifndef ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US
-    #define ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US 100000
+    #define ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US 1000000
 #endif
 
 /** @def ISO_TP_FRAME_PADDING
