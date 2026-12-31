@@ -110,7 +110,7 @@
 /** @cond ISOTP_INTERNAL */
 
 /* return logic true if 'a' is after 'b' */
-#define IsoTpTimeAfter(a, b) ((int32_t)((int32_t)(b) - (int32_t)(a)) < 0)
+#define IsoTpTimeAfter(a, b) ((int32_t)((uint32_t)(b) - (uint32_t)(a)) < 0)
 
 /*  invalid bs */
 #define ISOTP_INVALID_BS 0xFFFF

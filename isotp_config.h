@@ -71,7 +71,7 @@
  * deadline comparisons remain unambiguous.
  */
 #ifndef ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US
-    #define ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US 1000000
+    #define ISO_TP_DEFAULT_RESPONSE_TIMEOUT_US 200000
 #endif
 
 /** @def ISO_TP_FRAME_PADDING
